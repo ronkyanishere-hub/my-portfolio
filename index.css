@@ -1,0 +1,36 @@
+body{
+    background-image: url(background.png)
+}
+div{
+
+}
+.logo{
+width:150px
+}
+.login-box{
+width:350px;
+background-color:rgba(255,20,147,0.6);
+padding:20px
+margin:auto;
+text-align:center;
+}
+.form-group{					
+  width:400px
+  margin:20px auto;
+  text-align:left;
+}
+.forgot{
+ text-align:right;
+ margin-top:5px;
+}
+.btn{
+margin:20px;
+padding:20px;
+border:none;
+background-color:black;
+color:white;
+}
+.item{
+text-align:right;
+}
+
